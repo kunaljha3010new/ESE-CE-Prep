@@ -19,6 +19,13 @@ On macOS or Linux, run `npm install` once and then `npm start`.
 Start Anki first, then `start-app.bat`, and keep the black window open while you study.
 Got/Shaky in the app become Good/Again in Anki. Reviews done in Anki, including phone reviews after an AnkiWeb sync, show up in the app.
 
+## Extra Anki decks (`anki-decks/`)
+
+21 subject decks (BMC, RCC, Structural Analysis, Geotech, Engineering Maths and more), with their note screenshots.
+They have no review history, so every card starts as new.
+To import, double-click a `.apkg` file with Anki installed, or use *File → Import* in Anki.
+In the app's **Chapter planner**, pick each chapter's deck, or let it link automatically by name.
+
 ## What is *not* in this repo
 
 - `local-data/`: each person's own progress, Anki sync state, chapter plan and the original UPSC paper PDFs. It is created fresh on first run.
