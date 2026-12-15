@@ -1,0 +1,14 @@
+# dependencies & build output
+node_modules/
+client/node_modules/
+client/dist/
+*.tsbuildinfo
+.tsbuildinfo.client
+
+# personal progress, Anki link, backups, source PDFs (each user keeps their own)
+local-data/
+
+# secrets & local notes PDFs
+.env
+.env.*
+notes-pdfs/

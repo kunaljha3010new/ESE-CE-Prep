@@ -1,0 +1,29 @@
+# ESE Civil PYQ Flashcards: local app + two-way Anki sync
+
+A local copy of [subhankar34/ese-civil-pyq-flashcards](https://github.com/subhankar34/ese-civil-pyq-flashcards)
+that runs on your own computer, saves progress to disk and syncs both ways with Anki.
+
+## Quick start (Windows)
+
+1. Install **Node.js LTS** from https://nodejs.org. If you skip this, `start-app.bat` tries to install it with winget.
+2. Install **Anki** and the **AnkiConnect** add-on: *Tools → Add-ons → Get Add-ons…* → code `2055492159` → restart Anki.
+3. Download this repo: **Code → Download ZIP** and unzip it, or run
+   `git clone https://github.com/kunaljha3010new/ESE-CE-Prep.git`.
+4. Open Anki, then double-click **`start-app.bat`**. The first run installs packages (about a minute), then the app opens at http://127.0.0.1:5173.
+5. In the app, click the **Anki** pill (bottom-left) → **Put cards into Anki**. This creates the `ESE Civil PYQ` deck with one subdeck per subject.
+
+On macOS or Linux, run `npm install` once and then `npm start`.
+
+## Daily use
+
+Start Anki first, then `start-app.bat`, and keep the black window open while you study.
+Got/Shaky in the app become Good/Again in Anki. Reviews done in Anki, including phone reviews after an AnkiWeb sync, show up in the app.
+
+## What is *not* in this repo
+
+- `local-data/`: each person's own progress, Anki sync state, chapter plan and the original UPSC paper PDFs. It is created fresh on first run.
+  The "View original paper page" links for Paper I need those PDFs in `local-data/sources/`; everything else works without them.
+- Notes PDFs: if you have them, put them in `notes-pdfs/` and set `NOTES_PDF_DIR` to that folder.
+- AI answers in the doubt panel are optional. Set `LLM_API_KEY` (plus `LLM_MODEL` and `LLM_BASE_URL` if needed) as an environment variable. Never commit a key.
+
+See **LOCAL-SETUP.md** for full details: the chapter planner, deck study, projected score and optional settings.

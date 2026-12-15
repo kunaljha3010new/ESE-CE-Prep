@@ -1,0 +1,233 @@
+/* Styles for the local-build screens: chapter planner, Anki study,
+   projected score. Built on the deck's own tokens so light/dark and
+   colour schemes carry over. */
+
+.lp-wrap { max-width: 1100px; margin: 0 auto; padding: 0 14px 80px; font-family: var(--sans); color: var(--ink); }
+.lp-card { background: var(--card); border-radius: 16px; box-shadow: var(--cardshadow); padding: 16px 18px; margin: 14px 0; border: 1px solid rgba(var(--ink-rgb), .08); }
+.lp-card h3 { margin: 0 0 6px; font-family: var(--cond); font-weight: 600; font-size: 19px; letter-spacing: .01em; }
+.lp-kicker { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-dim); margin-bottom: 4px; }
+.lp-sub { color: var(--ink-dim); font-size: 14px; line-height: 1.45; }
+.lp-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.lp-grid2 { display: grid; grid-template-columns: 3fr 2fr; gap: 14px; }
+@media (max-width: 760px) { .lp-grid2 { grid-template-columns: 1fr; } }
+.lp-btn { font: inherit; font-size: 14px; padding: 7px 13px; border-radius: 10px; border: 1px solid rgba(var(--ink-rgb), .2); background: var(--card); color: var(--ink); cursor: pointer; }
+.lp-btn:hover { background: var(--softbg); }
+.lp-btn.primary { background: var(--ink); color: var(--onink); border-color: transparent; }
+.lp-btn:disabled { opacity: .45; cursor: default; }
+.lp-btn.sm { font-size: 12px; padding: 3px 8px; border-radius: 7px; }
+.lp-select { font: inherit; font-size: 13px; padding: 4px 6px; border-radius: 8px; border: 1px solid rgba(var(--ink-rgb), .22); background: var(--card); color: var(--ink); max-width: 100%; }
+.lp-tag { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--softbg); color: var(--ink); border: 1px solid rgba(var(--ink-rgb), .1); white-space: nowrap; }
+.lp-tag.tech { background: var(--lavsoft); }
+.lp-tag.nontech { background: var(--sagebg); }
+.lp-tag.warn { background: var(--butter); border-color: var(--amber); }
+.lp-tag.bad { background: var(--errbg); border-color: var(--errborder); color: var(--errtext); }
+.lp-tag.ghost { background: transparent; }
+.lp-missing { outline: 2px dashed var(--amber); outline-offset: 1px; }
+.lp-chip { display: inline-flex; flex-direction: column; gap: 1px; padding: 6px 10px; border-radius: 10px; background: var(--softbg); border: 1px solid rgba(var(--ink-rgb), .08); font-size: 13px; line-height: 1.3; }
+.lp-chip small { color: var(--ink-dim); font-size: 11px; }
+.lp-chip.tech { background: var(--lavsoft); }
+.lp-chip.nontech { background: var(--sagebg); }
+.lp-chip.missing { background: var(--butter); border: 1px dashed var(--amber); }
+.lp-day { display: grid; grid-template-columns: 92px 3fr 2fr; gap: 10px; padding: 8px 0; border-top: 1px solid rgba(var(--ink-rgb), .07); align-items: start; }
+.lp-day.today { background: linear-gradient(90deg, rgba(var(--ink-rgb), .05), transparent); border-radius: 8px; }
+.lp-day .d { font-size: 13px; font-weight: 600; }
+.lp-day .d small { display: block; font-weight: 400; color: var(--ink-dim); }
+.lp-day .col { display: flex; flex-wrap: wrap; gap: 6px; }
+@media (max-width: 640px) { .lp-day { grid-template-columns: 1fr; } }
+.lp-ch { display: grid; grid-template-columns: 54px 1fr; gap: 8px; padding: 9px 0; border-top: 1px solid rgba(var(--ink-rgb), .07); }
+.lp-ch.removed { opacity: .5; }
+.lp-ch .pos { display: flex; flex-direction: column; gap: 3px; align-items: stretch; }
+.lp-ch .nm { font-weight: 600; font-size: 14px; }
+.lp-ch .meta { font-size: 12px; color: var(--ink-dim); margin-top: 2px; }
+.lp-ch .ctl { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; align-items: center; }
+.lp-bar { height: 6px; border-radius: 6px; background: var(--trackbg); overflow: hidden; margin-top: 5px; }
+.lp-bar i { display: block; height: 100%; background: var(--lavdeep); }
+.lp-big { font-family: var(--disp); font-size: 54px; line-height: 1; }
+.lp-big small { font-family: var(--sans); font-size: 16px; color: var(--ink-dim); }
+.lp-table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+.lp-table th, .lp-table td { text-align: left; padding: 5px 6px; border-top: 1px solid rgba(var(--ink-rgb), .07); }
+.lp-table th { font-weight: 600; color: var(--ink-dim); font-size: 12px; }
+.lp-table td.n { text-align: right; font-variant-numeric: tabular-nums; }
+.lp-seg { display: inline-flex; border: 1px solid rgba(var(--ink-rgb), .2); border-radius: 10px; overflow: hidden; flex-wrap: wrap; }
+.lp-seg button { font: inherit; font-size: 13px; padding: 7px 12px; border: 0; background: var(--card); color: var(--ink); cursor: pointer; border-right: 1px solid rgba(var(--ink-rgb), .12); }
+.lp-seg button:last-child { border-right: 0; }
+.lp-seg button.on { background: var(--ink); color: var(--onink); }
+.lp-study-q, .lp-study-a { font-size: 18px; line-height: 1.55; overflow-wrap: anywhere; }
+.lp-study-q img, .lp-study-a img { max-width: 100%; height: auto; border-radius: 6px; }
+.lp-study-a { border-top: 1px dashed rgba(var(--ink-rgb), .25); margin-top: 14px; padding-top: 14px; }
+.lp-ease { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 16px; }
+.lp-ease button { font: inherit; padding: 10px 6px; border-radius: 10px; border: 1px solid rgba(var(--ink-rgb), .2); cursor: pointer; background: var(--card); color: var(--ink); }
+.lp-ease button b { display: block; font-size: 15px; }
+.lp-ease button small { color: var(--ink-dim); font-size: 11px; }
+.lp-ease .again { border-color: var(--bad); }
+.lp-ease .good { border-color: var(--greendeep); }
+.lp-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 12px 0; grid-column: 1 / -1; width: 100%; }
+@media (max-width: 640px) { .lp-nav { grid-template-columns: 1fr; } }
+.lp-nav button { text-align: left; font: inherit; color: var(--ink); background: var(--card); border: 1px solid rgba(var(--ink-rgb), .1); border-radius: 16px; padding: 14px 16px; box-shadow: var(--cardshadow); cursor: pointer; }
+.lp-nav button:hover { border-color: rgba(var(--ink-rgb), .3); }
+.lp-nav .t { font-family: var(--cond); font-weight: 600; font-size: 18px; }
+.lp-nav .s { font-size: 13px; color: var(--ink-dim); margin-top: 3px; line-height: 1.4; }
+.lp-gauge { display: block; width: 210px; max-width: 100%; }
+.lp-gauge .bg { stroke: var(--trackbg); }
+.lp-gauge .fg { stroke: var(--lavdeep); }
+.lp-gauge .band { stroke: var(--lav); }
+
+/* ---- Today hero (TodayHero.tsx): a drawing title-block with each
+   chapter's progress as a dimension line. Uses the theme tokens so it
+   follows light / dark and the colour schemes. ---- */
+.th { margin: 0 0 18px; padding: 22px 24px 18px; background: var(--card); color: var(--ink);
+  border: 1.5px solid rgba(var(--ink-rgb), .9); border-radius: 6px; position: relative; }
+.th::after { content: ""; position: absolute; inset: 5px; border: 1px solid rgba(var(--ink-rgb), .18); border-radius: 3px; pointer-events: none; }
+.th-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding-bottom: 14px;
+  border-bottom: 1px solid rgba(var(--ink-rgb), .2); }
+.th-title { margin: 0; font-family: var(--cond); font-weight: 600; font-size: clamp(26px, 4vw, 38px); line-height: 1.05; letter-spacing: -.005em; }
+.th-date { margin: 6px 0 0; font-family: var(--sans); font-size: 14px; color: var(--ink-dim, rgba(var(--ink-rgb), .65)); }
+.th-count { display: flex; flex-direction: column; align-items: flex-end; line-height: 1; }
+.th-count-n { font-family: var(--disp); font-size: clamp(44px, 7vw, 64px); font-variant-numeric: tabular-nums; }
+.th-count-d { font-family: var(--sans); font-size: 14px; color: var(--ink-dim, rgba(var(--ink-rgb), .65)); margin-top: 4px; }
+.th-rows { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 16px; }
+.th-row-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 8px; }
+.th-name { font-family: var(--sans); font-weight: 600; font-size: 16px; }
+.th-num { font-family: var(--sans); font-size: 15px; font-variant-numeric: tabular-nums; color: var(--ink-dim, rgba(var(--ink-rgb), .7)); white-space: nowrap; }
+.th-row.ok .th-num { color: var(--ink); font-weight: 600; }
+.th-dim { position: relative; height: 14px; }
+.th-dim-track { position: absolute; left: 0; right: 0; top: 6px; height: 2px; background: rgba(var(--ink-rgb), .22); }
+.th-dim-fill { position: absolute; left: 0; top: 4px; height: 6px; background: var(--cta); border-radius: 1px; transition: width .5s ease; }
+.th-dim-tick { position: absolute; top: 0; width: 2px; height: 14px; background: rgba(var(--ink-rgb), .55); }
+.th-dim-tick.l { left: 0; } .th-dim-tick.r { right: 0; }
+.th-row.ok .th-dim-fill { background: var(--ink); }
+.th-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.th-go { font: 600 16px var(--sans); padding: 12px 22px; border-radius: 4px; border: 0; cursor: pointer; background: var(--ink); color: var(--card); }
+.th-go:hover { filter: brightness(1.15); }
+.th-ghost { font: 600 15px var(--sans); padding: 11px 18px; border-radius: 4px; cursor: pointer; background: transparent; color: var(--ink); border: 1.5px solid rgba(var(--ink-rgb), .45); }
+.th-ghost:hover { border-color: var(--ink); }
+.th-go:focus-visible, .th-ghost:focus-visible { outline: 3px solid var(--cta); outline-offset: 2px; }
+.th-note, .th-empty { margin: 14px 0 0; font: 13px/1.5 var(--sans); color: var(--ink-dim, rgba(var(--ink-rgb), .62)); max-width: 70ch; }
+@media (prefers-reduced-motion: reduce) { .th-dim-fill { transition: none; } }
+@media (max-width: 560px) { .th { padding: 18px 16px 14px; } .th-head { align-items: flex-start; } }
+.th-extra { font-weight: 400; font-size: 13px; color: var(--ink-dim, rgba(var(--ink-rgb), .6)); }
+.studymenu { margin: 6px 0 14px; }
+.studymenu > summary { cursor: pointer; font: 600 14px var(--sans); color: var(--ink); padding: 8px 12px; border: 1.5px solid rgba(var(--ink-rgb), .3); border-radius: 4px; display: inline-block; list-style: none; }
+.studymenu > summary::-webkit-details-marker { display: none; }
+.studymenu > summary::before { content: "▸ "; }
+.studymenu[open] > summary::before { content: "▾ "; }
+.studymenu[open] > summary { margin-bottom: 10px; }
+.studymenu > summary:focus-visible { outline: 3px solid var(--cta); outline-offset: 2px; }
+
+/* The study screen opens straight on the card: the deck banner is
+   redundant there (UI pass 2026-12-07). */
+.wrap.mode-app .hero.hero-strip { display: none; }
+
+/* ---- Home information architecture (UI pass 2, 2026-12-07) ----
+   One clear reading order, top to bottom: what to do today → how you're
+   doing → where to go next → reference material → settings. Done with
+   `order` so the components keep their logic untouched. */
+#coverView { display: flex; flex-direction: column; }
+#coverView > .th { order: 0; }
+#coverView > .cov-grid { order: 1; }
+#coverView > .cov-themerow { order: 2; margin-top: 18px; opacity: .85; }
+#coverView > .dash-topbar, #coverView > .dash-greet, #coverView > .dash-chipsrow, #coverView > .dash-replayrow,
+#coverView > .cov-strip-top, #coverView > .cov-guard-top { order: 0; }
+
+#coverView > .cov-grid > .cov-kpis { order: 1; }
+#coverView > .cov-grid > .lp-nav { order: 2; }
+#coverView > .cov-grid > .cov-shaky { order: 3; }
+#coverView > .cov-grid > .cov-sec { order: 4; }
+#coverView > .cov-grid > .cov-tools { order: 5; }
+#coverView > .cov-grid > .cov-madeeasy, #coverView > .cov-grid > .cov-notes { order: 6; }
+#coverView > .cov-grid > .cov-deckstrip { order: 7; }
+#coverView > .cov-grid > .cov-guard { order: 8; }
+#coverView > .cov-grid > .cov-foot { order: 9; }
+/* The pace strip repeats the Pace tile, and the "Today's set" tile repeats
+   the Today panel right above it. */
+#coverView > .cov-grid > .plan-pace-strip { display: none; }
+#coverView .cov-kpis > .cov-kpi:first-child { display: none; }
+@media (min-width: 760px) { #coverView .cov-kpis { grid-template-columns: repeat(3, 1fr); } }
+/* Sections become real boxes (they were display:contents), so they can be
+   ordered as a whole and keep their contents together. */
+#coverView > .cov-grid > .cov-sec { display: grid; grid-column: span 12; grid-template-columns: repeat(12, 1fr); gap: 14px; }
+#coverView > .cov-grid > #cov-sec-today { order: 4; }
+#coverView > .cov-grid > #cov-sec-study { order: 5; }
+#coverView > .cov-grid > #cov-sec-progress { order: 6; }
+#coverView > .cov-grid > .cov-sec > .cov-sec-head { border-top: 1px solid rgba(var(--ink-rgb), .14); padding-top: 14px; margin-top: 6px; }
+
+/* Planner: today's chapter controls tucked behind one "Change" link. */
+.tp-change { margin-top: 8px; }
+.tp-change > summary { cursor: pointer; display: inline-block; font: 600 13px var(--sans); color: var(--ink-dim, rgba(var(--ink-rgb), .7));
+  text-decoration: underline; text-underline-offset: 3px; list-style: none; }
+.tp-change > summary::-webkit-details-marker { display: none; }
+.tp-change > summary:hover { color: var(--ink); }
+.tp-change > summary:focus-visible { outline: 2px solid var(--cta); outline-offset: 2px; }
+
+/* Page header used on the planner (and any full-page view). */
+.pg-head { padding: 22px 2px 6px; }
+.pg-head h1 { margin: 0; font-family: var(--cond); font-weight: 600; font-size: clamp(28px, 4.2vw, 40px); line-height: 1.05; color: var(--ink); }
+.pg-head p { margin: 6px 0 0; font: 15px/1.5 var(--sans); color: var(--ink-dim, rgba(var(--ink-rgb), .7)); max-width: 70ch; }
+.lp-day.lp-day-head { border: 0; padding-bottom: 0; }
+.lp-day.lp-day-head .col { font: 600 12px var(--sans); color: var(--ink-dim, rgba(var(--ink-rgb), .65)); }
+.ch-more { margin-top: 6px; }
+.ch-more > summary { cursor: pointer; display: inline-block; list-style: none; font: 600 12px var(--sans); color: var(--ink-dim, rgba(var(--ink-rgb), .65)); text-decoration: underline; text-underline-offset: 3px; }
+.ch-more > summary::-webkit-details-marker { display: none; }
+.ch-more > summary:hover { color: var(--ink); }
+.ch-more > summary:focus-visible { outline: 2px solid var(--cta); outline-offset: 2px; }
+/* The floating "Ask AI" button is always on screen, so the AI card was a repeat. */
+#coverView > .cov-grid > .cov-tools { display: none; }
+/* Notes card sits on the same light tint as Made Easy in dark mode, but kept
+   the dark-theme light text — unreadable. Use the Made Easy card's ink. */
+[data-theme="dark"] #coverView .cov-notes h3 { color: rgb(20, 18, 16); }
+[data-theme="dark"] #coverView .cov-notes .cov-sub { color: rgba(20, 18, 16, .7); }
+[data-theme="dark"] #coverView .cov-notes .cov-kicker { color: rgba(20, 18, 16, .55); }
+#coverView > .cov-grid > .cov-sec { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+#cov-sec-progress > .plan-road { grid-column: span 5; }
+#cov-sec-progress > .lp-card { grid-column: span 7; }
+@media (max-width: 1180px) {
+  #cov-sec-progress > .plan-road, #cov-sec-progress > .lp-card,
+  #cov-sec-progress > .plan-cover, #cov-sec-progress > .cov-side { grid-column: span 12; }
+}
+/* Question screen: a question reads at a comfortable size so the options sit
+   above the fold; long stems step down further. */
+.wrap.mode-app .card .front { font-size: clamp(20px, 2.3vw, 26px); line-height: 1.35; letter-spacing: -.005em; }
+
+/* Anki revision bar (planner today card + chapter list). */
+.ak-bar { margin-top: 10px; max-width: 420px; }
+.ak-bar.compact { margin-top: 6px; }
+.ak-bar-top { display: flex; justify-content: space-between; gap: 10px; font: 13px/1.4 var(--sans); color: var(--ink); }
+.ak-bar-top b { font-weight: 700; }
+.ak-today { color: var(--ink-dim, rgba(var(--ink-rgb), .65)); white-space: nowrap; }
+.ak-track { margin-top: 5px; height: 6px; border-radius: 3px; background: rgba(var(--ink-rgb), .12); overflow: hidden; }
+.ak-track > i { display: block; height: 100%; background: var(--cta); border-radius: 3px; transition: width .5s ease; }
+.ak-bar-none { margin-top: 6px; font: 12px var(--sans); color: var(--ink-dim, rgba(var(--ink-rgb), .6)); }
+@media (prefers-reduced-motion: reduce) { .ak-track > i { transition: none; } }
+.th-anki { margin-top: 6px; font: 13px/1.4 var(--sans); color: var(--ink-dim, rgba(var(--ink-rgb), .68)); }
+
+.ak-bar.nodeck .ak-track > i { background: #d9534f; }
+.ak-bar.nodeck .ak-bar-top { color: #e06c68; }
+.ak-mini { display: flex; align-items: center; gap: 6px; margin-top: 5px; }
+.ak-mini-track { flex: 1; min-width: 60px; height: 4px; border-radius: 2px; background: rgba(var(--ink-rgb), .14); overflow: hidden; }
+.ak-mini-track > i { display: block; height: 100%; background: var(--cta); }
+.ak-mini.nodeck .ak-mini-track > i { background: #d9534f; }
+.ak-mini-lab { font: 11px var(--sans); color: var(--ink-dim, rgba(var(--ink-rgb), .65)); white-space: nowrap; }
+.ak-mini.nodeck .ak-mini-lab { color: #e06c68; }
+
+/* Targets & progress: got-it segment + attempted-to-revise segment */
+.plan-crow .cb.cb2{display:flex}
+.plan-crow .cb.cb2 i{border-radius:0;flex:0 0 auto}
+.plan-crow .cb.cb2 i:first-child{border-radius:99px 0 0 99px}
+.plan-crow .cb.cb2 i.rev{opacity:.38;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.55) 0 2px,transparent 2px 5px)!important;border-radius:0 99px 99px 0}
+.plan-crow .cp{flex:0 0 78px;line-height:1.15}
+.plan-crow .cp .cp-rev{display:block;font-size:.68rem;font-weight:500;color:var(--ink-dim)}
+
+/* Chapter planner: past days */
+.lp-past-toggle{margin:4px 0 10px}
+.lp-past-toggle small{font-weight:400;opacity:.8}
+.lp-day.past{opacity:.92;background:repeating-linear-gradient(135deg,transparent 0 10px,rgba(127,127,127,.05) 10px 20px)}
+.lp-chip.past.hit{border-color:#3c9a5f;border-style:solid}
+.lp-chip.past.hit>span:first-child{color:#2f8a52}
+.lp-chip.past.miss{border-color:#d9534f;border-style:dashed}
+.lp-chip.past.miss>span:first-child{color:#c9413d}
+.lp-chip.past.extra{border-style:dotted;opacity:.9}
+.lp-past-none{font-size:.78rem;color:var(--ink-dim);font-style:italic}
+.lp-past-sep{font-size:.72rem;color:var(--ink-dim);border-top:1px dashed var(--track);margin:6px 0 2px;padding-top:4px}
+
+/* chapter picker lists every chapter: keep it scrollable */
+.chipdd-menu{max-height:min(70vh,560px);overflow-y:auto}
