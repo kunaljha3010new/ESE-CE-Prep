@@ -1,0 +1,383 @@
+{
+ "about": "Chapters: q = average questions a year in ESE 2022-26, calc = share needing calculation, sTheory/sCalc = typical seconds a question, target = seconds to aim for. Tests: chapter of each question in order, * = needs calculation. Prior: [share of questions attempted, accuracy] by how revised the chapter is; your own results replace it.",
+ "exam": "2027-01-31",
+ "prior": {
+  "1": {
+   "fresh": [
+    0.98,
+    0.76
+   ],
+   "stale": [
+    0.95,
+    0.68
+   ],
+   "none": [
+    0.9,
+    0.58
+   ],
+   "aptitude": [
+    0.96,
+    0.85
+   ],
+   "ca": [
+    0.92,
+    0.66
+   ]
+  },
+  "2": {
+   "fresh": [
+    0.95,
+    0.84
+   ],
+   "stale": [
+    0.92,
+    0.77
+   ],
+   "none": [
+    0.46,
+    0.76
+   ]
+  }
+ },
+ "chapters": {
+  "som": {
+   "name": "Strength of Materials",
+   "paper": 2,
+   "app": [
+    "SOM"
+   ],
+   "q": 20.8,
+   "calc": 0.43,
+   "sTheory": 85,
+   "sCalc": 125,
+   "target": 95
+  },
+  "structural": {
+   "name": "Structural Analysis",
+   "paper": 2,
+   "app": [
+    "Structural"
+   ],
+   "q": 3.8,
+   "calc": 0.11,
+   "sTheory": 80,
+   "sCalc": 115,
+   "target": 90
+  },
+  "bmc": {
+   "name": "Building Materials",
+   "paper": 2,
+   "app": [
+    "BMC"
+   ],
+   "q": 14.2,
+   "calc": 0.07,
+   "sTheory": 40,
+   "sCalc": 90,
+   "target": 40
+  },
+  "hydrology": {
+   "name": "Hydrology",
+   "paper": 2,
+   "app": [
+    "Hydrology"
+   ],
+   "q": 5.4,
+   "calc": 0.26,
+   "sTheory": 45,
+   "sCalc": 90,
+   "target": 55
+  },
+  "ocf": {
+   "name": "Open Channel Flow",
+   "paper": 2,
+   "app": [
+    "OCF"
+   ],
+   "q": 1.0,
+   "calc": 0.2,
+   "sTheory": 60,
+   "sCalc": 90,
+   "target": 65
+  },
+  "fluid": {
+   "name": "Fluid Mechanics",
+   "paper": 2,
+   "app": [
+    "Fluid"
+   ],
+   "q": 9.0,
+   "calc": 0.55,
+   "sTheory": 65,
+   "sCalc": 100,
+   "target": 80
+  },
+  "hm": {
+   "name": "Hydraulic Machines",
+   "paper": 2,
+   "app": [
+    "Fluid"
+   ],
+   "q": 3.4,
+   "calc": 0.4,
+   "sTheory": 50,
+   "sCalc": 90,
+   "target": 70
+  },
+  "irrigation": {
+   "name": "Irrigation",
+   "paper": 2,
+   "app": [
+    "Irrigation"
+   ],
+   "q": 7.8,
+   "calc": 0.11,
+   "sTheory": 60,
+   "sCalc": 90,
+   "target": 60
+  },
+  "survey": {
+   "name": "Surveying and Geology",
+   "paper": 2,
+   "app": [
+    "Survey"
+   ],
+   "q": 11.6,
+   "calc": 0.26,
+   "sTheory": 45,
+   "sCalc": 85,
+   "target": 55
+  },
+  "environment": {
+   "name": "Environmental Engineering",
+   "paper": 2,
+   "app": [
+    "Environment"
+   ],
+   "q": 12.4,
+   "calc": 0.16,
+   "sTheory": 50,
+   "sCalc": 95,
+   "target": 50
+  },
+  "geotech": {
+   "name": "Geotechnical",
+   "paper": 2,
+   "app": [
+    "Soil"
+   ],
+   "q": 13.8,
+   "calc": 0.26,
+   "sTheory": 55,
+   "sCalc": 95,
+   "target": 60
+  },
+  "rcc": {
+   "name": "RCC and Masonry",
+   "paper": 2,
+   "app": [
+    "RCC"
+   ],
+   "q": 10.0,
+   "calc": 0.32,
+   "sTheory": 50,
+   "sCalc": 115,
+   "target": 70
+  },
+  "cpm": {
+   "name": "CPM and Construction",
+   "paper": 2,
+   "app": [
+    "CPM",
+    "Construction"
+   ],
+   "q": 12.2,
+   "calc": 0.23,
+   "sTheory": 55,
+   "sCalc": 65,
+   "target": 50
+  },
+  "highway": {
+   "name": "Highways",
+   "paper": 2,
+   "app": [
+    "Highway"
+   ],
+   "q": 8.8,
+   "calc": 0.16,
+   "sTheory": 50,
+   "sCalc": 120,
+   "target": 55
+  },
+  "railway": {
+   "name": "Railways, Airports, Docks, Tunnels",
+   "paper": 2,
+   "app": [
+    "Railway"
+   ],
+   "q": 4.0,
+   "calc": 0.1,
+   "sTheory": 45,
+   "sCalc": 90,
+   "target": 50
+  },
+  "steel": {
+   "name": "Steel Design",
+   "paper": 2,
+   "app": [
+    "Steel"
+   ],
+   "q": 11.8,
+   "calc": 0.2,
+   "sTheory": 50,
+   "sCalc": 100,
+   "target": 60
+  },
+  "maths": {
+   "name": "Engineering Maths",
+   "paper": 1,
+   "app": [
+    "P1Maths"
+   ],
+   "q": 13.1,
+   "calc": 0.67,
+   "sTheory": 60,
+   "sCalc": 120,
+   "target": 100
+  },
+  "energy": {
+   "name": "Energy and Environment",
+   "paper": 1,
+   "app": [
+    "P1Energy"
+   ],
+   "q": 7.9,
+   "calc": 0.03,
+   "sTheory": 40,
+   "sCalc": 130,
+   "target": 35
+  },
+  "pm": {
+   "name": "Project Management",
+   "paper": 1,
+   "app": [
+    "P1PM"
+   ],
+   "q": 6.5,
+   "calc": 0.01,
+   "sTheory": 50,
+   "sCalc": 135,
+   "target": 45
+  },
+  "ict": {
+   "name": "ICT",
+   "paper": 1,
+   "app": [
+    "P1ICT"
+   ],
+   "q": 11.7,
+   "calc": 0.11,
+   "sTheory": 40,
+   "sCalc": 130,
+   "target": 45
+  },
+  "matsci": {
+   "name": "Material Science",
+   "paper": 1,
+   "app": [
+    "P1MatSci"
+   ],
+   "q": 6.7,
+   "calc": 0.18,
+   "sTheory": 40,
+   "sCalc": 115,
+   "target": 50
+  },
+  "aptitude": {
+   "name": "Aptitude and Reasoning",
+   "paper": 1,
+   "app": [
+    "P1Aptitude"
+   ],
+   "q": 14.9,
+   "calc": 0.48,
+   "sTheory": 65,
+   "sCalc": 130,
+   "target": 85
+  },
+  "design": {
+   "name": "Design, Drawing, Safety",
+   "paper": 1,
+   "app": [
+    "P1Design"
+   ],
+   "q": 8.1,
+   "calc": 0.03,
+   "sTheory": 55,
+   "sCalc": 125,
+   "target": 50
+  },
+  "standards": {
+   "name": "Standards and Quality",
+   "paper": 1,
+   "app": [
+    "P1Standards"
+   ],
+   "q": 7.1,
+   "calc": 0.01,
+   "sTheory": 50,
+   "sCalc": 130,
+   "target": 45
+  },
+  "ethics": {
+   "name": "Ethics",
+   "paper": 1,
+   "app": [
+    "P1Ethics"
+   ],
+   "q": 10.1,
+   "calc": 0.0,
+   "sTheory": 50,
+   "sCalc": 130,
+   "target": 40
+  },
+  "ca": {
+   "name": "Current Affairs",
+   "paper": 1,
+   "app": [
+    "P1CA"
+   ],
+   "q": 14.1,
+   "calc": 0.0,
+   "sTheory": 40,
+   "sCalc": 130,
+   "target": 30
+  }
+ },
+ "tests": {
+  "23": {
+   "paper": 1,
+   "q": "ca ca ca ca ca ca ethics ethics ethics ethics ethics ethics ethics ethics ethics energy energy energy energy energy energy energy energy energy ict ict ict ict ict ict ict ict design design design design design design design design design standards standards standards standards standards standards standards* standards standards pm pm pm pm pm pm pm pm matsci matsci matsci matsci matsci matsci* matsci matsci matsci matsci matsci matsci matsci matsci matsci maths* maths* maths* maths* maths* maths* maths* aptitude* aptitude aptitude* aptitude* aptitude aptitude* aptitude* aptitude aptitude* aptitude ca ca ethics ethics energy energy ict ict pm pm"
+  },
+  "24": {
+   "paper": 2,
+   "q": "som* som som* som som som som som* som som* som som som som som som steel steel steel steel steel* steel* steel steel steel* steel steel steel structural structural structural structural structural structural* structural* structural rcc rcc* rcc rcc* rcc* rcc rcc rcc rcc rcc rcc environment* environment environment environment environment* environment environment* environment environment environment* environment environment environment environment* geotech geotech* geotech geotech* geotech geotech* geotech* geotech geotech* geotech geotech hydrology hydrology* hydrology hydrology* hydrology* hydrology hydrology irrigation* irrigation irrigation* irrigation* irrigation irrigation fluid fluid* fluid fluid fluid* fluid fluid fluid* fluid fluid fluid hm* hm ocf ocf* ocf ocf ocf cpm* cpm cpm cpm* cpm* cpm cpm* cpm* highway* highway* highway highway highway highway* highway* highway* railway* railway railway railway* railway railway bmc bmc bmc bmc bmc bmc bmc bmc bmc* survey survey* survey survey* survey survey som som rcc rcc environment geotech irrigation hm highway bmc"
+  },
+  "25": {
+   "paper": 1,
+   "q": "ca ca ca ca ca ca ethics ethics ethics ethics ethics ethics ethics energy energy energy energy energy energy energy energy energy energy energy energy ict ict ict ict ict ict ict design design design design design design design design standards standards standards standards standards standards standards standards pm pm* pm pm* pm* pm pm matsci matsci matsci matsci matsci matsci matsci matsci matsci matsci matsci matsci matsci standards maths* maths maths* maths maths* maths maths maths* maths* maths* aptitude* aptitude* aptitude* aptitude* aptitude aptitude* aptitude* aptitude* aptitude* aptitude aptitude* ca ca ethics pm energy energy standards pm ict ict"
+  },
+  "26": {
+   "paper": 2,
+   "q": "som* som som som som* som som som som* som som som som som* som som som steel steel steel* steel steel* steel* steel steel steel steel structural structural* structural structural structural structural structural* structural* rcc rcc* rcc* rcc rcc rcc rcc* rcc rcc* rcc* rcc rcc rcc rcc environment* environment environment hydrology environment environment* environment environment environment environment geotech geotech geotech geotech* geotech* geotech* geotech* geotech* geotech* geotech geotech* hydrology* hydrology* hydrology hydrology* hydrology irrigation irrigation irrigation irrigation* irrigation fluid* fluid* fluid fluid fluid fluid* fluid fluid fluid fluid fluid* fluid hm hm* hm hm* ocf ocf* ocf* cpm cpm cpm cpm* cpm cpm cpm* cpm* cpm highway highway* highway* highway* highway highway* highway highway* railway railway railway* railway railway railway bmc bmc railway bmc bmc bmc bmc bmc bmc bmc survey* survey* survey survey survey survey survey* survey* steel structural rcc environment environment geotech geotech hydrology fluid bmc"
+  },
+  "27": {
+   "paper": 1,
+   "q": "ca ca ca ca ca ca ca ethics ethics ethics ethics ethics ethics ethics energy energy energy energy energy energy energy energy energy energy energy ict ict ict ict ict ict ict ict design design design design design design design design* standards standards standards standards standards standards standards standards pm pm pm pm pm pm pm* pm* pm pm matsci matsci matsci matsci matsci matsci matsci* matsci matsci matsci matsci* matsci matsci matsci maths maths* maths maths maths* maths maths* maths aptitude* aptitude* aptitude* aptitude* aptitude* aptitude* aptitude aptitude* aptitude* aptitude ca ca pm ethics energy energy ict pm pm"
+  },
+  "28": {
+   "paper": 2,
+   "q": "som* som som som som som som* som* som som* som* som som som* steel* steel steel steel steel steel* steel steel steel* structural* structural structural structural* structural* structural structural* structural structural* structural* rcc rcc* rcc* rcc* rcc rcc* rcc* rcc rcc* rcc rcc rcc rcc rcc* rcc rcc environment hydrology environment* environment environment* environment* environment* environment environment* environment environment environment environment environment geotech* geotech* geotech geotech* geotech* geotech geotech geotech geotech hydrology* hydrology* hydrology* hydrology irrigation irrigation* irrigation* irrigation irrigation irrigation irrigation fluid* fluid* fluid* fluid fluid* fluid* fluid* fluid* fluid fluid hm hm* hm ocf* ocf* ocf cpm cpm cpm cpm* cpm* cpm* cpm* cpm* highway highway highway highway* highway* highway* highway highway railway* railway* railway* railway* railway* railway railway railway railway bmc bmc survey bmc bmc bmc bmc* survey* survey* survey* survey survey* survey* survey steel rcc environment geotech irrigation fluid hm ocf highway bmc bmc survey"
+  }
+ }
+}

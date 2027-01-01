@@ -26,6 +26,12 @@ They have no review history, so every card starts as new.
 To import, double-click a `.apkg` file with Anki installed, or use *File → Import* in Anki.
 In the app's **Chapter planner**, pick each chapter's deck, or let it link automatically by name.
 
+## Project your score (`score-analysis/`)
+
+Run `node score-analysis/analyse.mjs`, fill in your MadeEasy results in the file it creates, and run it again.
+It corrects wrong MadeEasy answers, forecasts both papers and ranks chapters by marks to gain.
+**[CLAUDE.md](CLAUDE.md)** has the steps, and tells any AI assistant how to turn the report into a plan.
+
 ## What is *not* in this repo
 
 - `local-data/`: each person's own progress, Anki sync state, chapter plan and the original UPSC paper PDFs. It is created fresh on first run.
