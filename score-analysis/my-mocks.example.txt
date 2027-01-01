@@ -1,0 +1,88 @@
+# YOUR MOCK RESULTS. Lines starting with # are notes.
+# Open each finished test on MadeEasy (View Result), and copy the question numbers
+# that are marked wrong and the ones you left blank. Everything else counts as right.
+# Ranges work: 9-12. Leave a test empty if you have not taken it.
+#
+#   date      the day you took it, as year-month-day (Paper I and II of one mock: same date)
+#   minutes   time you really worked, without idle minutes at the end
+#   score     the score MadeEasy shows; only used to check your lists
+#   picked    only for the questions in wrong-answer-keys.csv that were marked wrong, e.g. 82=A
+#   slow      optional: questions that took over 3 minutes, in seconds, e.g. 75=510 57=466
+
+target: 350
+exam: 2027-01-31
+
+Test 23
+date:
+minutes:
+score:
+wrong:
+blank:
+picked:
+slow:
+
+Test 24
+date:
+minutes:
+score:
+wrong:
+blank:
+picked:
+slow:
+
+Test 25
+date:
+minutes:
+score:
+wrong:
+blank:
+picked:
+slow:
+
+Test 26
+date:
+minutes:
+score:
+wrong:
+blank:
+picked:
+slow:
+
+Test 27
+date:
+minutes:
+score:
+wrong:
+blank:
+picked:
+slow:
+
+Test 28
+date:
+minutes:
+score:
+wrong:
+blank:
+picked:
+slow:
+
+# Any other full mock: add two more lines, so the script knows the chapters.
+# Test 29
+# paper: 1
+# chapters: ca=1-15 aptitude=16-30 maths=31-43 ...
+
+# Chapter names: som structural bmc hydrology ocf fluid hm irrigation survey environment
+# geotech rcc cpm highway railway steel | maths energy pm ict matsci aptitude design
+# standards ethics ca
+
+Revision
+# The app's record is used by default. Correct it here for anything you revised elsewhere
+# (books, notes, classes): fresh = in the last 30 days, stale = earlier, none = not studied.
+# steel: none
+# rcc: fresh
+
+Plan
+# Optional: what you will have revised by each mock, to see the forecast for that day.
+# 2027-01-10: maths matsci standards
+# 2027-01-17: steel hm survey ict
+# 2027-01-31: ca

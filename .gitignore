@@ -12,3 +12,8 @@ local-data/
 .env
 .env.*
 notes-pdfs/
+
+# score analysis: your own results stay on your computer
+score-analysis/my-mocks.txt
+score-analysis/my-progress.json
+score-analysis/out/

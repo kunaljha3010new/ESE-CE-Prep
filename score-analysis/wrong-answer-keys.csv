@@ -1,0 +1,10 @@
+test,question,madeeasy_key,correct,status,about,why
+23,82,D,A,wrong,"Two pipes filling a tank, one shut after 4 minutes","Together they fill 7/15 in 4 min. The 20-minute pipe needs 10 min 40 s more, so 14 min 40 s in all."
+24,32,D,C,wrong,"Flexibility and stiffness matrices, which statement is right","Flexibility matrix x stiffness matrix = identity matrix. Diagonal terms of a flexibility matrix are always positive, so D is false."
+26,96,A,D,wrong,"Thoma cavitation factor of a pump, Hm 40 m and NPSH 4 m","Thoma factor = NPSH / Hm = 4 / 40 = 0.1."
+27,21,B,D,wrong,"Meaning of habitat","Habitat is the place where a species lives. The flora and fauna of an area are its biotic community."
+27,58,D,C,wrong,"Meaning of sinking fund","A sinking fund is the yearly amount set aside to recover the invested capital."
+27,69,B,A,wrong,"Silsbee rule in superconductivity","The rule limits the current: its own magnetic field must not pass the critical field."
+28,81,C,B,wrong,"Uplift in a gravity dam with a drainage gallery","Uplift goes from a linear variation to a bi-linear one, reduced at the gallery."
+28,78,A,A or C,disputed,"Salinity class of water with EC 1200 micro-mho/cm","Two scales exist. IS 11624 calls EC below 1500 low. The 250 / 750 / 2250 scale makes 1200 high (C3)."
+28,106,C,C or D,disputed,"Net cash flow after 4 months","Depends on whether the payment due at the start of month 5 is counted."
