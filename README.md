@@ -21,10 +21,15 @@ Got/Shaky in the app become Good/Again in Anki. Reviews done in Anki, including 
 
 ## Extra Anki decks (`anki-decks/`)
 
-21 subject decks (BMC, RCC, Structural Analysis, Geotech, Engineering Maths and more), with their note screenshots.
+24 subject decks (BMC, RCC, Steel, Geotech, Engineering Maths, Material Science and more), with their note screenshots.
+Each deck is split into Parts by how often its topics came up in past papers: Part 1 is the most asked, so study it first.
 They have no review history, so every card starts as new.
 To import, double-click a `.apkg` file with Anki installed, or use *File → Import* in Anki.
 In the app's **Chapter planner**, pick each chapter's deck, or let it link automatically by name.
+
+**Imported the December decks already?** Importing again updates the text and adds the new cards without touching your progress, but cards you already have stay where they are instead of moving into the Parts.
+To get the Parts, delete the old subject decks in Anki first, then import. That also clears your progress on those decks.
+The December Environment Engineering cards were imported into Anki's *Default* deck, so look for them there.
 
 ## Project your score (`score-analysis/`)
 

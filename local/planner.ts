@@ -266,14 +266,13 @@ export function createPlanner(opts: { dataDir: string; anki: Anki; cards: () => 
 
   async function refreshDecks(): Promise<boolean> {
     try {
-      const names = (await opts.anki<string[]>("deckNames", {}, 4000)).filter(
-        (n) => n !== "Default" && !n.startsWith("ESE Civil PYQ"),
-      );
+      // By id: sub-decks of different chapters share names ("Part 4 - Rarely asked").
+      const ids = await opts.anki<Record<string, number>>("deckNamesAndIds", {}, 4000);
+      const names = Object.keys(ids).filter((n) => n !== "Default" && !n.startsWith("ESE Civil PYQ"));
+      const full = new Map(names.map((n) => [String(ids[n]), n]));
       const stats = await opts.anki<Record<string, any>>("getDeckStats", { decks: names }, 8000);
-      const full = new Map<string, string>();
-      for (const n of names) full.set(n.split("::").pop() as string, n);
-      state.deckCache = Object.values(stats).map((s: any) => ({
-        name: full.get(String(s.name)) ?? String(s.name),
+      state.deckCache = Object.entries(stats).map(([did, s]: [string, any]) => ({
+        name: full.get(did) ?? full.get(String(s.deck_id)) ?? String(s.name),
         total: Number(s.total_in_deck) || 0,
         fresh: Number(s.new_count) || 0,
       }));
@@ -286,17 +285,21 @@ export function createPlanner(opts: { dataDir: string; anki: Anki; cards: () => 
   }
 
   function ownerOf(deck: string): string | null {
-    for (const c of CHAPTERS) if (state.deckOverride[c.id]?.includes(deck)) return c.id;
-    for (const c of CHAPTERS) {
-      if (state.deckOverride[c.id]) continue;
-      if (c.deckHints.some((h) => new RegExp(`(^|[^A-Za-z])${escRe(h)}([^A-Za-z]|$)`, "i").test(deck))) return c.id;
+    for (const c of CHAPTERS) if (state.deckOverride[c.id]?.some((o) => deck === o || deck.startsWith(o + "::"))) return c.id;
+    // The top deck's own name decides ("Part 3 - Safety net" is not the
+    // Safety chapter); the full name only if that says nothing.
+    for (const name of [deck.split("::")[0]!, deck]) {
+      for (const c of CHAPTERS) {
+        if (state.deckOverride[c.id]) continue;
+        if (c.deckHints.some((h) => new RegExp(`(^|[^A-Za-z])${escRe(h)}([^A-Za-z]|$)`, "i").test(name))) return c.id;
+      }
     }
     return null;
   }
 
   function decksFor(id: string): DeckStat[] {
     const ov = state.deckOverride[id];
-    if (ov) return state.deckCache.filter((d) => ov.includes(d.name));
+    if (ov) return state.deckCache.filter((d) => ov.some((o) => d.name === o || d.name.startsWith(o + "::")));
     return state.deckCache.filter((d) => ownerOf(d.name) === id);
   }
 
